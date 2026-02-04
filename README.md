@@ -109,8 +109,6 @@ Because dopamine is:
 
 ## 🔗 Original Gist
 
-HTP Dopamine Mechanics — [Gist Version](https://gist.github.com/ChaosGod208/282440f6696c5743a21be36b11a9f7b4)
-
 Full archive (100+ Frameworks): [ChaosGod208 gist](https://gist.github.com/ChaosGod208)
 ---
 
